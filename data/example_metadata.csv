@@ -1,0 +1,49 @@
+strain,species,country,source,year
+EC_01,E. coli,USA,Human clinical,2016
+EC_02,E. coli,France,Human clinical,2013
+EC_03,E. coli,France,Human clinical,2022
+EC_04,E. coli,France,Human clinical,2022
+EC_05,E. coli,Liechtenstein,Wastewater,2021
+EC_06,E. coli,Germany,Environment,2015
+EC_07,E. coli,Germany,Wastewater,2015
+EC_08,E. coli,Germany,Environment,2019
+EC_09,E. coli,Germany,Human clinical,2013
+EC_10,E. coli,Germany,Human clinical,2017
+EC_11,E. coli,UK,Livestock,2018
+EC_12,E. coli,USA,Human clinical,2016
+EC_13,E. coli,USA,Human clinical,2013
+EC_14,E. coli,UK,Human clinical,2014
+EC_15,E. coli,France,Livestock,2022
+EC_16,E. coli,UK,Livestock,2018
+EC_17,E. coli,Liechtenstein,Wastewater,2019
+EC_18,E. coli,Liechtenstein,Wastewater,2018
+EC_19,E. coli,Germany,Wastewater,2020
+EC_20,E. coli,Liechtenstein,Wastewater,2012
+EC_21,E. coli,France,Wastewater,2014
+EC_22,E. coli,USA,Livestock,2015
+EC_23,E. coli,Liechtenstein,Wastewater,2015
+EC_24,E. coli,Liechtenstein,Human clinical,2020
+KP_25,K. pneumoniae,USA,Environment,2012
+KP_26,K. pneumoniae,France,Human clinical,2015
+KP_27,K. pneumoniae,Spain,Human clinical,2021
+KP_28,K. pneumoniae,Greece,Human clinical,2015
+KP_29,K. pneumoniae,Greece,Wastewater,2016
+KP_30,K. pneumoniae,Spain,Human clinical,2019
+KP_31,K. pneumoniae,Spain,Wastewater,2012
+KP_32,K. pneumoniae,Spain,Human clinical,2021
+KP_33,K. pneumoniae,France,Wastewater,2012
+KP_34,K. pneumoniae,Italy,Wastewater,2017
+KP_35,K. pneumoniae,Spain,Environment,2022
+KP_36,K. pneumoniae,Italy,Human clinical,2021
+KP_37,K. pneumoniae,USA,Environment,2020
+KP_38,K. pneumoniae,USA,Environment,2018
+KP_39,K. pneumoniae,Italy,Wastewater,2021
+KP_40,K. pneumoniae,France,Environment,2015
+KP_41,K. pneumoniae,Italy,Human clinical,2021
+KP_42,K. pneumoniae,Italy,Human clinical,2018
+KP_43,K. pneumoniae,Greece,Livestock,2021
+KP_44,K. pneumoniae,France,Environment,2022
+KP_45,K. pneumoniae,Spain,Environment,2022
+KP_46,K. pneumoniae,Spain,Human clinical,2017
+KP_47,K. pneumoniae,Greece,Human clinical,2022
+KP_48,K. pneumoniae,Italy,Environment,2020
