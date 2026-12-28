@@ -12,6 +12,10 @@ from scipy.cluster.hierarchy import leaves_list, linkage
 
 st.set_page_config(page_title="AMR Dashboard", layout="wide")
 DATA = Path(__file__).parent / "data"
+try:
+    APP_VERSION = (Path(__file__).parent / "VERSION").read_text().strip()
+except OSError:
+    APP_VERSION = "unknown"
 META_FILTERS = ["species", "country", "source"]
 
 def read_amr(src) -> pd.DataFrame:
@@ -46,6 +50,11 @@ if amr_up and meta_up:
         st.session_state["example"] = False
     except Exception as e:
         st.sidebar.error(str(e))
+
+filters_box = st.sidebar.container()
+st.sidebar.divider()
+st.sidebar.caption(f"Antibiotic Resistance Dashboard . v{APP_VERSION}")
+st.sidebar.caption((f"https://gitlab.com/vtilloy/ard"))
 
 st.title("Antibiotic Resistance Dashboard (ARD)")
 if "amr" not in st.session_state:
