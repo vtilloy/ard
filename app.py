@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # from https://gitlab.com/vtilloy/ard
-# AMR Resistance Dashboard (ARD), displaying interactive heatmap of antimicrobial resistance genes per bacterial strain (AMRFinderPlus output) linked to metadata such as country and isolation source
+# AMR Resistance Dashboard (ARD) is a tool based on attractive charts that allows displaying of AMRFinderPlus results along with their associated metadata (country, isolation source,...)
 
 from pathlib import Path
 import numpy as np
