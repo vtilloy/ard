@@ -1,12 +1,22 @@
 # Antibiotic Resistance Dashboard (ARD)
 
-Nice and interactive tool to read AMRFinderPlus outputs
+![ARD version](https://img.shields.io/badge/ARD%20version-1.0.0-blue)
+[![The GNU General Public License, Version 3.0](https://img.shields.io/badge/license-GPL3-yellow.svg)](http://www.gnu.org/licenses/gpl-3.0.txt)
 
-Tools: AMRFinderPlus and Streamlit
+Nice and interactive tool to display AMRFinderPlus outputs
+
+This tool works with [AMRFinderPlus](https://github.com/ncbi/amr) and [Streamlit](https://github.com/streamlit/streamlit).
 
 ---
 
-## Installation and run
+## Quick Start
+
+* Online version:
+[ARD app](https://antibioticresistancedashboard.streamlit.app/)
+
+
+* Local version:
+
 ```bash
 git clone https://gitlab.com/vtilloy/ard.git
 cd ard
